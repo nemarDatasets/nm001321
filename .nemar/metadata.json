@@ -1,0 +1,91 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Krzysztof Basiński": {
+      "orcid": "0000-0002-1280-3383",
+      "affiliations": [
+        {
+          "name": "Gdańsk Medical University",
+          "identifier": "https://ror.org/019sbgd69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Alexandre Celma-Miralles": {
+      "orcid": "0000-0003-2557-6308"
+    },
+    "David R. Quiroga-Martinez": {
+      "orcid": "0000-0001-8242-6395"
+    },
+    "Peter Vuust": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17086849",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s42003-025-08999-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001321",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001321",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG dataset for the paper \"Inharmonicity enhances brain signals of attentional capture and auditory stream segregation\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.99 GB (115 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw continuous 33-channel EEG recordings (30 scalp/mastoid EEG, 2 EOG, 1 ECG) from 37 participants who passively listened to a roving oddball paradigm. The sequences contained harmonic, constant-jitter inharmonic, and changing-jitter inharmonic complex tones while participants watched a silent movie. The data support investigation of how inharmonicity affects neural signatures of attentional capture and auditory stream segregation.",
+  "methods_description": "EEG was recorded with BrainVision Recorder at 1000 Hz (the pilot participant at 5000 Hz) from 30 EEG channels, 2 EOG channels and 1 ECG channel. Participants completed a passive auditory roving oddball task with harmonic and inharmonic complex tones while watching a silent movie. Stimulus triggers encode deviance, condition and fundamental frequency.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "inharmonicity"
+    },
+    {
+      "term": "roving oddball"
+    },
+    {
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "auditory stream segregation"
+    },
+    {
+      "term": "attentional capture"
+    }
+  ],
+  "source_hash": "94207e54c39eee64e6cafdd303fb8d37f33120f9fdae75095e34192405bd659d"
+}
