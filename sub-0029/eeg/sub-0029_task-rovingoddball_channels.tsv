@@ -1,0 +1,34 @@
+name	type	units	sampling_frequency	low_cutoff	high_cutoff	description
+Fp1	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+Fp2	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+F7	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+F3	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+Fz	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+F4	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+F8	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+FC5	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+FC1	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+FC2	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+FC6	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+T7	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+C3	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+Cz	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+C4	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+T8	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+M1	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+CP5	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+CP1	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+CP2	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+CP6	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+M2	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+P7	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+P3	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+Pz	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+P4	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+P8	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+O1	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+Oz	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+O2	EEG	uV	1000.0	0.016	n/a	Active scalp/mastoid Ag/AgCl EEG electrode
+CanEye	EOG	uV	1000.0	0.016	n/a	Horizontal outer-canthus EOG electrode
+LowEye	EOG	uV	1000.0	0.016	n/a	Vertical infraorbital EOG electrode
+Heart	ECG	uV	1000.0	0.016	n/a	Bipolar electrocardiogram (ECG) channel

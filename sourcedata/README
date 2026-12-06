@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.5281/zenodo.17086849`)
+
+Source deposit: Krzysztof Basiński (with co-authors Alexandre Celma-Miralles, David R. Quiroga-Martinez, and Peter Vuust), `EEG dataset for the paper "Inharmonicity enhances brain signals of attentional capture and auditory stream segregation"`, Zenodo, https://doi.org/10.5281/zenodo.17086849 (concept DOI `10.5281/zenodo.13939896`, `CC-BY-4.0`).
+
+- Converted from `raw.tar.gz` (`5.26 GB`): all `38` native INT_16 BrainVision recordings across all `37` participant folders (`0001`..`0037`; `0020` has two split recordings `Inharmonic0020.0000` and `Inharmonic0020` mapped to `run-01` and `run-02`; macOS `._*` AppleDouble resource-fork files and `.DS_Store` files were discarded).
+- Omitted: `all.p` (`228.8 MB` Python pickle of group-averaged MNE `Evoked` objects used by figure scripts), keeping this repository strictly raw continuous EEG (`DatasetType: "raw"`).

@@ -1,0 +1,25 @@
+{
+  "TaskName": "rovingoddball",
+  "TaskDescription": "Passive auditory roving oddball paradigm with harmonic, constant-jitter inharmonic, and changing-jitter inharmonic complex tones presented over headphones while participants watched a silent movie (Basiński et al., 2025).",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "32-channel active BrainVision system (BrainVision Recorder V. 1.24.0001)",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "FCz online (re-referenced offline in paper to mastoids M1/M2 / MastL/MastR)",
+  "EEGGround": "Gnd",
+  "EEGPlacementScheme": "10-20 system (30 scalp/mastoid EEG + 2 EOG + 1 ECG)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 2376.08,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BrainVision Recorder hardware analog passband (10 s time constant)": {
+      "HighPassCutoffHz": 0.016
+    }
+  },
+  "EEGChannelCount": 30,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

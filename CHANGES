@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS curation of all 38 raw BrainVision EEG+EOG+ECG recordings across all 37 participants from Zenodo 10.5281/zenodo.17086849 (Basiński et al., 2025, Communications Biology 10.1038/s42003-025-08999-5) under task-rovingoddball with decoded XYZ stimulus trigger levels, scrubbed .vmrk New Segment dates, verbatim Aarhus University DNC-IRB-2022-009 ethics approval, and 4-file derivatives/neuralreport QC.

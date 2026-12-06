@@ -1,0 +1,27 @@
+{
+  "Name": "EEG dataset for the paper \"Inharmonicity enhances brain signals of attentional capture and auditory stream segregation\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Krzysztof Basiński",
+    "Alexandre Celma-Miralles",
+    "David R. Quiroga-Martinez",
+    "Peter Vuust"
+  ],
+  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite Basiński et al. (2025, Communications Biology, https://doi.org/10.1038/s42003-025-08999-5) and the Zenodo data release (https://doi.org/10.5281/zenodo.17086849).",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.17086849",
+      "URL": "https://doi.org/10.5281/zenodo.17086849"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s42003-025-08999-5",
+    "https://doi.org/10.5281/zenodo.17086849"
+  ],
+  "EthicsApprovals": [
+    "All participants received monetary compensation for their participation and signed an informed consent form. The study was approved by the department's Institutional Review Board at Aarhus University (reference number DNC-IRB-2022-009) and followed the Declaration of Helsinki."
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "BrainVision stimulus marker ('S XYZ' encoding deviance X, harmonicity condition Y, and F0 = 50*Z Hz)",
+    "Levels": {
+      "New Segment": "BrainVision Recorder recording segment start boundary",
+      "S 11": "Standard tone (X=0), harmonic partials (Y=1), fundamental frequency F0 = 50 Hz (Z=1; code 011)",
+      "S 12": "Standard tone (X=0), harmonic partials (Y=1), fundamental frequency F0 = 100 Hz (Z=2; code 012)",
+      "S 13": "Standard tone (X=0), harmonic partials (Y=1), fundamental frequency F0 = 150 Hz (Z=3; code 013)",
+      "S 14": "Standard tone (X=0), harmonic partials (Y=1), fundamental frequency F0 = 200 Hz (Z=4; code 014)",
+      "S 15": "Standard tone (X=0), harmonic partials (Y=1), fundamental frequency F0 = 250 Hz (Z=5; code 015)",
+      "S 16": "Standard tone (X=0), harmonic partials (Y=1), fundamental frequency F0 = 300 Hz (Z=6; code 016)",
+      "S 17": "Standard tone (X=0), harmonic partials (Y=1), fundamental frequency F0 = 350 Hz (Z=7; code 017)",
+      "S 21": "Standard tone (X=0), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 50 Hz (Z=1; code 021)",
+      "S 22": "Standard tone (X=0), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 100 Hz (Z=2; code 022)",
+      "S 23": "Standard tone (X=0), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 150 Hz (Z=3; code 023)",
+      "S 24": "Standard tone (X=0), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 200 Hz (Z=4; code 024)",
+      "S 25": "Standard tone (X=0), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 250 Hz (Z=5; code 025)",
+      "S 26": "Standard tone (X=0), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 300 Hz (Z=6; code 026)",
+      "S 27": "Standard tone (X=0), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 350 Hz (Z=7; code 027)",
+      "S 31": "Standard tone (X=0), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 50 Hz (Z=1; code 031)",
+      "S 32": "Standard tone (X=0), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 100 Hz (Z=2; code 032)",
+      "S 33": "Standard tone (X=0), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 150 Hz (Z=3; code 033)",
+      "S 34": "Standard tone (X=0), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 200 Hz (Z=4; code 034)",
+      "S 35": "Standard tone (X=0), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 250 Hz (Z=5; code 035)",
+      "S 36": "Standard tone (X=0), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 300 Hz (Z=6; code 036)",
+      "S 37": "Standard tone (X=0), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 350 Hz (Z=7; code 037)",
+      "S111": "Deviant F0 change tone (X=1), harmonic partials (Y=1), fundamental frequency F0 = 50 Hz (Z=1; code 111)",
+      "S112": "Deviant F0 change tone (X=1), harmonic partials (Y=1), fundamental frequency F0 = 100 Hz (Z=2; code 112)",
+      "S113": "Deviant F0 change tone (X=1), harmonic partials (Y=1), fundamental frequency F0 = 150 Hz (Z=3; code 113)",
+      "S114": "Deviant F0 change tone (X=1), harmonic partials (Y=1), fundamental frequency F0 = 200 Hz (Z=4; code 114)",
+      "S115": "Deviant F0 change tone (X=1), harmonic partials (Y=1), fundamental frequency F0 = 250 Hz (Z=5; code 115)",
+      "S116": "Deviant F0 change tone (X=1), harmonic partials (Y=1), fundamental frequency F0 = 300 Hz (Z=6; code 116)",
+      "S117": "Deviant F0 change tone (X=1), harmonic partials (Y=1), fundamental frequency F0 = 350 Hz (Z=7; code 117)",
+      "S121": "Deviant F0 change tone (X=1), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 50 Hz (Z=1; code 121)",
+      "S122": "Deviant F0 change tone (X=1), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 100 Hz (Z=2; code 122)",
+      "S123": "Deviant F0 change tone (X=1), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 150 Hz (Z=3; code 123)",
+      "S124": "Deviant F0 change tone (X=1), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 200 Hz (Z=4; code 124)",
+      "S125": "Deviant F0 change tone (X=1), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 250 Hz (Z=5; code 125)",
+      "S126": "Deviant F0 change tone (X=1), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 300 Hz (Z=6; code 126)",
+      "S127": "Deviant F0 change tone (X=1), constant-jitter inharmonic partials (Y=2), fundamental frequency F0 = 350 Hz (Z=7; code 127)",
+      "S131": "Deviant F0 change tone (X=1), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 50 Hz (Z=1; code 131)",
+      "S132": "Deviant F0 change tone (X=1), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 100 Hz (Z=2; code 132)",
+      "S133": "Deviant F0 change tone (X=1), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 150 Hz (Z=3; code 133)",
+      "S134": "Deviant F0 change tone (X=1), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 200 Hz (Z=4; code 134)",
+      "S135": "Deviant F0 change tone (X=1), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 250 Hz (Z=5; code 135)",
+      "S136": "Deviant F0 change tone (X=1), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 300 Hz (Z=6; code 136)",
+      "S137": "Deviant F0 change tone (X=1), changing-jitter inharmonic partials (Y=3), fundamental frequency F0 = 350 Hz (Z=7; code 137)"
+    }
+  },
+  "value": {
+    "Description": "Numeric 3-digit stimulus trigger integer XYZ (or n/a for segment boundaries)"
+  },
+  "sample": {
+    "Description": "Zero-based sample index"
+  }
+}

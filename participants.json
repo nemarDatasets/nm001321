@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier mapped from upstream folders 0001..0037"
+  },
+  "n_runs": {
+    "Description": "Number of continuous BrainVision recording files for this participant (2 for sub-0020, 1 for all others)"
+  },
+  "upstream_vhdr": {
+    "Description": "Original BrainVision header filename(s) in Zenodo 10.5281/zenodo.17086849 raw.tar.gz"
+  }
+}
